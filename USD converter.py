@@ -1,5 +1,4 @@
 # Function to convert USD to INR  
-import np in numpy
 def converter(usd_val):               
       
     # Multiply USD value by 83 to convert into INR  
