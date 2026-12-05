@@ -1,5 +1,5 @@
 # Take number input from user
-number_to_check = int(input("What is the number you want to check? "))      
+number_to_check = int(input("What is the number you want to check? "))        
 
 # Check if number is divisible by 2
 if number_to_check % 2 == 0:
