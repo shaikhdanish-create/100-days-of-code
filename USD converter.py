@@ -1,4 +1,4 @@
-# Function to convert USD to INR    
+# Function to convert USD to INR      
 def converter(usd_val):                             
       
     # Multiply USD value by 83 to convert into INR   
