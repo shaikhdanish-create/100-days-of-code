@@ -11,6 +11,6 @@ def converter(usd_val):
 # Take input from user (convert input string to float number)  
 usd = float(input("Enter amount in USD: "))
 
-# Call the function and pass user input
+# Call the function and pass user input 
 converter(usd)
  
